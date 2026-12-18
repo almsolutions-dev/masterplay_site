@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04140c"/><stop offset=".65" stop-color="#1f6b3a"/><stop offset="1" stop-color="#04140c"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g)"/>
+  <path d="M378 410.0 L448 720.0 L308 720.0 Z" fill="#04140c" opacity="0.70"/>
+  <path d="M250 328.0 L320 720.0 L180 720.0 Z" fill="#04140c" opacity="0.86"/>
+  <path d="M188 257.0 L258 720.0 L118 720.0 Z" fill="#04140c" opacity="0.95"/>
+  <path d="M64 368.0 L134 720.0 L-6 720.0 Z" fill="#04140c" opacity="0.67"/>
+  <path d="M152 317.0 L222 720.0 L82 720.0 Z" fill="#04140c" opacity="0.76"/>
+  <path d="M277 263.0 L347 720.0 L207 720.0 Z" fill="#04140c" opacity="0.93"/>
+  <path d="M189 213.0 L259 720.0 L119 720.0 Z" fill="#04140c" opacity="0.92"/>
+  <path d="M-2 367.0 L68 720.0 L-72 720.0 Z" fill="#04140c" opacity="0.91"/>
+  <path d="M209 404.0 L279 720.0 L139 720.0 Z" fill="#04140c" opacity="0.76"/>
+  <path d="M42 181.0 L112 720.0 L-28 720.0 Z" fill="#04140c" opacity="0.71"/>
+  <path d="M-23 230.0 L47 720.0 L-93 720.0 Z" fill="#04140c" opacity="0.64"/>
+  <path d="M531 230.0 L601 720.0 L461 720.0 Z" fill="#04140c" opacity="0.91"/>
+  <path d="M323 351.0 L393 720.0 L253 720.0 Z" fill="#04140c" opacity="0.81"/>
+  <path d="M279 307.0 L349 720.0 L209 720.0 Z" fill="#04140c" opacity="0.64"/>
+  <rect x="0" y="720" width="600" height="180" fill="#04140c"/>
+  <rect width="600" height="900" fill="url(#fade)"/>
+  <text x="300.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#fff" opacity=".75">UM FILME DEMO</text>
+  <text x="300.0" y="710" text-anchor="middle" font-family="Montserrat, Poppins, Arial Black, Arial, sans-serif" font-weight="900" font-size="70" letter-spacing="2" fill="#fff">FLORESTA</text><text x="300.0" y="780" text-anchor="middle" font-family="Montserrat, Poppins, Arial Black, Arial, sans-serif" font-weight="900" font-size="70" letter-spacing="2" fill="#fff">SILENCIOSA</text>
+  <text x="300.0" y="850" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="4" fill="#fff" opacity=".7">2023</text>
+</svg>

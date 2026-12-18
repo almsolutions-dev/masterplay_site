@@ -1,0 +1,158 @@
+[
+ {
+  "slug": "horizonte",
+  "title": "Horizonte",
+  "type": "movie",
+  "year": 2025,
+  "genre": "Aventura",
+  "rating": 7.8,
+  "colors": [
+   "#0b1d3a",
+   "#e8553e",
+   "#ffd27a"
+  ]
+ },
+ {
+  "slug": "mare-alta",
+  "title": "Maré Alta",
+  "type": "movie",
+  "year": 2024,
+  "genre": "Drama",
+  "rating": 7.1,
+  "colors": [
+   "#032b36",
+   "#0f8fa0",
+   "#c8f4ff"
+  ]
+ },
+ {
+  "slug": "cidade-neon",
+  "title": "Cidade Neon",
+  "type": "movie",
+  "year": 2025,
+  "genre": "Ficção científica",
+  "rating": 8.2,
+  "colors": [
+   "#14002b",
+   "#b3127a",
+   "#36e0ff"
+  ]
+ },
+ {
+  "slug": "floresta-silenciosa",
+  "title": "Floresta Silenciosa",
+  "type": "movie",
+  "year": 2023,
+  "genre": "Suspense",
+  "rating": 6.9,
+  "colors": [
+   "#04140c",
+   "#1f6b3a",
+   "#c9f27a"
+  ]
+ },
+ {
+  "slug": "o-ultimo-verao",
+  "title": "O Último Verão",
+  "type": "movie",
+  "year": 2024,
+  "genre": "Romance",
+  "rating": 7.4,
+  "colors": [
+   "#3b0d1a",
+   "#f08a4b",
+   "#ffe3b0"
+  ]
+ },
+ {
+  "slug": "rotas-do-sul",
+  "title": "Rotas do Sul",
+  "type": "movie",
+  "year": 2022,
+  "genre": "Documentário",
+  "rating": 8.0,
+  "colors": [
+   "#1a1206",
+   "#a8642a",
+   "#ffd9a0"
+  ]
+ },
+ {
+  "slug": "ceu-de-inverno",
+  "title": "Céu de Inverno",
+  "type": "movie",
+  "year": 2025,
+  "genre": "Família",
+  "rating": 7.6,
+  "colors": [
+   "#0a1630",
+   "#4b6fd6",
+   "#e8f0ff"
+  ]
+ },
+ {
+  "slug": "farol",
+  "title": "Farol",
+  "type": "movie",
+  "year": 2023,
+  "genre": "Mistério",
+  "rating": 7.0,
+  "colors": [
+   "#071018",
+   "#2b4f6e",
+   "#ffcf5a"
+  ]
+ },
+ {
+  "slug": "cronicas-da-serra",
+  "title": "Crônicas da Serra",
+  "type": "series",
+  "year": 2025,
+  "genre": "Drama",
+  "rating": 8.4,
+  "colors": [
+   "#120a1e",
+   "#6b3fa0",
+   "#f5c8ff"
+  ]
+ },
+ {
+  "slug": "laboratorio-7",
+  "title": "Laboratório 7",
+  "type": "series",
+  "year": 2024,
+  "genre": "Ficção científica",
+  "rating": 7.9,
+  "colors": [
+   "#001a1a",
+   "#00a389",
+   "#9dfff0"
+  ]
+ },
+ {
+  "slug": "vizinhos",
+  "title": "Vizinhos",
+  "type": "series",
+  "year": 2025,
+  "genre": "Comédia",
+  "rating": 7.3,
+  "colors": [
+   "#2a1400",
+   "#ff9f1c",
+   "#fff3d6"
+  ]
+ },
+ {
+  "slug": "expedicao-azul",
+  "title": "Expedição Azul",
+  "type": "series",
+  "year": 2023,
+  "genre": "Documentário",
+  "rating": 8.6,
+  "colors": [
+   "#001226",
+   "#0077b6",
+   "#90e0ef"
+  ]
+ }
+]

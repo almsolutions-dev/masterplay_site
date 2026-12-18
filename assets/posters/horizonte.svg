@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1d3a"/><stop offset=".65" stop-color="#e8553e"/><stop offset="1" stop-color="#0b1d3a"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g)"/>
+  <circle cx="372.0" cy="378.0" r="150" fill="#ffd27a" opacity=".92"/>
+  <circle cx="372.0" cy="378.0" r="230" fill="#ffd27a" opacity=".12"/>
+  <rect x="0" y="522" width="600" height="22" fill="#0b1d3a" opacity=".55"/>
+  <rect x="0" y="568" width="600" height="19" fill="#0b1d3a" opacity=".55"/>
+  <rect x="0" y="614" width="600" height="16" fill="#0b1d3a" opacity=".55"/>
+  <rect x="0" y="660" width="600" height="13" fill="#0b1d3a" opacity=".55"/>
+  <rect width="600" height="900" fill="url(#fade)"/>
+  <text x="300.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#fff" opacity=".75">UM FILME DEMO</text>
+  <text x="300.0" y="780" text-anchor="middle" font-family="Montserrat, Poppins, Arial Black, Arial, sans-serif" font-weight="900" font-size="70" letter-spacing="2" fill="#fff">HORIZONTE</text>
+  <text x="300.0" y="850" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="4" fill="#fff" opacity=".7">2025</text>
+</svg>

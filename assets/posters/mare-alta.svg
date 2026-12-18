@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#032b36"/><stop offset=".65" stop-color="#0f8fa0"/><stop offset="1" stop-color="#032b36"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g)"/>
+  <path d="M0 360.0 Q 75 334.0 150 360.0 Q 225 386.0 300 360.0 Q 375 334.0 450 360.0 Q 525 386.0 600 360.0 L600 900 L0 900 Z" fill="#c8f4ff" opacity="0.10"/>
+  <path d="M0 415.0 Q 75 385.0 150 415.0 Q 225 445.0 300 415.0 Q 375 385.0 450 415.0 Q 525 445.0 600 415.0 L600 900 L0 900 Z" fill="#0f8fa0" opacity="0.17"/>
+  <path d="M0 470.0 Q 75 436.0 150 470.0 Q 225 504.0 300 470.0 Q 375 436.0 450 470.0 Q 525 504.0 600 470.0 L600 900 L0 900 Z" fill="#0f8fa0" opacity="0.24"/>
+  <path d="M0 525.0 Q 75 487.0 150 525.0 Q 225 563.0 300 525.0 Q 375 487.0 450 525.0 Q 525 563.0 600 525.0 L600 900 L0 900 Z" fill="#0f8fa0" opacity="0.31"/>
+  <path d="M0 580.0 Q 75 538.0 150 580.0 Q 225 622.0 300 580.0 Q 375 538.0 450 580.0 Q 525 622.0 600 580.0 L600 900 L0 900 Z" fill="#0f8fa0" opacity="0.38"/>
+  <path d="M0 635.0 Q 75 589.0 150 635.0 Q 225 681.0 300 635.0 Q 375 589.0 450 635.0 Q 525 681.0 600 635.0 L600 900 L0 900 Z" fill="#0f8fa0" opacity="0.45"/>
+  <path d="M0 690.0 Q 75 640.0 150 690.0 Q 225 740.0 300 690.0 Q 375 640.0 450 690.0 Q 525 740.0 600 690.0 L600 900 L0 900 Z" fill="#0f8fa0" opacity="0.52"/>
+  <rect width="600" height="900" fill="url(#fade)"/>
+  <text x="300.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#fff" opacity=".75">UM FILME DEMO</text>
+  <text x="300.0" y="780" text-anchor="middle" font-family="Montserrat, Poppins, Arial Black, Arial, sans-serif" font-weight="900" font-size="70" letter-spacing="2" fill="#fff">MARÉ ALTA</text>
+  <text x="300.0" y="850" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="4" fill="#fff" opacity=".7">2024</text>
+</svg>

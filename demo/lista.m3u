@@ -1,0 +1,49 @@
+#EXTM3U url-tvg="http://127.0.0.1:8099/demo/guia.xml"
+#EXTINF:-1 tvg-id="aquario.demo" tvg-logo="http://127.0.0.1:8099/demo/img/canal-aquario.png" group-title="Transmissões",Aquário 24h
+http://127.0.0.1:8099/demo/live/aquario/index.m3u8
+#EXTINF:-1 tvg-id="estudio.demo" tvg-logo="http://127.0.0.1:8099/demo/img/canal-estudio.png" group-title="Transmissões",Estúdio Lo-fi
+http://127.0.0.1:8099/demo/live/estudio/index.m3u8
+#EXTINF:-1 tvg-id="natureza.demo" tvg-logo="http://127.0.0.1:8099/demo/img/canal-natureza.png" group-title="Transmissões",Janela da Natureza
+http://127.0.0.1:8099/demo/live/natureza/index.m3u8
+#EXTINF:-1 tvg-id="cidade.demo" tvg-logo="http://127.0.0.1:8099/demo/img/canal-cidade.png" group-title="Transmissões",Cidade em Movimento
+http://127.0.0.1:8099/demo/live/cidade/index.m3u8
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/horizonte.png" group-title="Filmes (Aventura)",Horizonte (2025)
+http://127.0.0.1:8099/demo/video/horizonte.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/mare-alta.png" group-title="Filmes (Drama)",Maré Alta (2024)
+http://127.0.0.1:8099/demo/video/mare-alta.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/cidade-neon.png" group-title="Filmes (Ficção científica)",Cidade Neon (2025)
+http://127.0.0.1:8099/demo/video/cidade-neon.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/floresta-silenciosa.png" group-title="Filmes (Suspense)",Floresta Silenciosa (2023)
+http://127.0.0.1:8099/demo/video/floresta-silenciosa.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/o-ultimo-verao.png" group-title="Filmes (Romance)",O Último Verão (2024)
+http://127.0.0.1:8099/demo/video/o-ultimo-verao.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/rotas-do-sul.png" group-title="Filmes (Documentário)",Rotas do Sul (2022)
+http://127.0.0.1:8099/demo/video/rotas-do-sul.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/ceu-de-inverno.png" group-title="Filmes (Família)",Céu de Inverno (2025)
+http://127.0.0.1:8099/demo/video/ceu-de-inverno.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/farol.png" group-title="Filmes (Mistério)",Farol (2023)
+http://127.0.0.1:8099/demo/video/farol.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/cronicas-da-serra.png" group-title="Séries",Crônicas da Serra S01E01 O Chamado
+http://127.0.0.1:8099/demo/video/cronicas-da-serra-s01e01.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/cronicas-da-serra.png" group-title="Séries",Crônicas da Serra S01E02 A Trilha Velha
+http://127.0.0.1:8099/demo/video/cronicas-da-serra-s01e02.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/cronicas-da-serra.png" group-title="Séries",Crônicas da Serra S01E03 Neblina
+http://127.0.0.1:8099/demo/video/cronicas-da-serra-s01e03.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/laboratorio-7.png" group-title="Séries",Laboratório 7 S01E01 Protocolo Zero
+http://127.0.0.1:8099/demo/video/laboratorio-7-s01e01.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/laboratorio-7.png" group-title="Séries",Laboratório 7 S01E02 Variáveis
+http://127.0.0.1:8099/demo/video/laboratorio-7-s01e02.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/laboratorio-7.png" group-title="Séries",Laboratório 7 S01E03 Resultado
+http://127.0.0.1:8099/demo/video/laboratorio-7-s01e03.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/vizinhos.png" group-title="Séries",Vizinhos S01E01 A Mudança
+http://127.0.0.1:8099/demo/video/vizinhos-s01e01.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/vizinhos.png" group-title="Séries",Vizinhos S01E02 O Churrasco
+http://127.0.0.1:8099/demo/video/vizinhos-s01e02.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/vizinhos.png" group-title="Séries",Vizinhos S01E03 A Reunião
+http://127.0.0.1:8099/demo/video/vizinhos-s01e03.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/expedicao-azul.png" group-title="Séries",Expedição Azul S01E01 Mar Aberto
+http://127.0.0.1:8099/demo/video/expedicao-azul-s01e01.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/expedicao-azul.png" group-title="Séries",Expedição Azul S01E02 Recifes
+http://127.0.0.1:8099/demo/video/expedicao-azul-s01e02.mp4
+#EXTINF:-1 tvg-logo="http://127.0.0.1:8099/demo/img/expedicao-azul.png" group-title="Séries",Expedição Azul S01E03 Profundezas
+http://127.0.0.1:8099/demo/video/expedicao-azul-s01e03.mp4

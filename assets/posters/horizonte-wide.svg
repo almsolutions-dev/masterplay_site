@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1d3a"/><stop offset=".7" stop-color="#e8553e"/><stop offset="1" stop-color="#0b1d3a"/></linearGradient>
+    <radialGradient id="glow" cx=".7" cy=".35" r=".6"><stop offset="0" stop-color="#ffd27a" stop-opacity=".25"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#g)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <circle cx="793.6" cy="302.4" r="150" fill="#ffd27a" opacity=".92"/>
+  <circle cx="793.6" cy="302.4" r="230" fill="#ffd27a" opacity=".12"/>
+  <rect x="0" y="418" width="1280" height="22" fill="#0b1d3a" opacity=".55"/>
+  <rect x="0" y="464" width="1280" height="19" fill="#0b1d3a" opacity=".55"/>
+  <rect x="0" y="510" width="1280" height="16" fill="#0b1d3a" opacity=".55"/>
+  <rect x="0" y="556" width="1280" height="13" fill="#0b1d3a" opacity=".55"/>
+</svg>

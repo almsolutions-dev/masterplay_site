@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120a1e"/><stop offset=".65" stop-color="#6b3fa0"/><stop offset="1" stop-color="#120a1e"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g)"/>
+  <path d="M0 900 L0 380 L92 334 L188 352 L301 454 L457 301 L561 329 L600 900 Z" fill="#6b3fa0" opacity="0.45"/>
+  <path d="M0 900 L0 453 L117 486 L258 446 L351 505 L476 470 L590 562 L683 451 L600 900 Z" fill="#6b3fa0" opacity="0.7"/>
+  <path d="M0 900 L0 630 L114 664 L232 666 L386 634 L504 623 L626 608 L600 900 Z" fill="#120a1e" opacity="0.95"/>
+  <circle cx="150.0" cy="225.0" r="60" fill="#f5c8ff" opacity=".8"/>
+  <rect width="600" height="900" fill="url(#fade)"/>
+  <text x="300.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#fff" opacity=".75">SÉRIE ORIGINAL DEMO</text>
+  <text x="300.0" y="710" text-anchor="middle" font-family="Montserrat, Poppins, Arial Black, Arial, sans-serif" font-weight="900" font-size="70" letter-spacing="2" fill="#fff">CRÔNICAS DA</text><text x="300.0" y="780" text-anchor="middle" font-family="Montserrat, Poppins, Arial Black, Arial, sans-serif" font-weight="900" font-size="70" letter-spacing="2" fill="#fff">SERRA</text>
+  <text x="300.0" y="850" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="4" fill="#fff" opacity=".7">2025</text>
+</svg>

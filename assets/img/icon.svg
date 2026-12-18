@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#1c0306"/><stop offset=".6" stop-color="#0a0102"/><stop offset="1" stop-color="#020202"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="48"/></filter>
+    <filter id="frost" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+    <filter id="pglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".26"/>
+      <stop offset=".45" stop-color="#ffffff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".03"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".75"/>
+      <stop offset=".45" stop-color="#ffffff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#ff3b47" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a63"/><stop offset=".55" stop-color="#e50914"/><stop offset="1" stop-color="#9e0610"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="panel"><rect x="106" y="106" width="300" height="300" rx="78"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- brilhos vermelhos atras do vidro -->
+  <g filter="url(#glow)">
+    <circle cx="150" cy="140" r="125" fill="#e50914" opacity=".85"/>
+    <circle cx="390" cy="395" r="135" fill="#b3050f" opacity=".8"/>
+    <circle cx="420" cy="110" r="60" fill="#ff3b47" opacity=".35"/>
+  </g>
+  <!-- vidro fosco: versao mais difusa dos brilhos, recortada na placa -->
+  <g clip-path="url(#panel)">
+    <rect width="512" height="512" fill="#0b0b0e" opacity=".55"/>
+    <g filter="url(#frost)">
+      <circle cx="150" cy="140" r="125" fill="#ff2a36" opacity=".75"/>
+      <circle cx="390" cy="395" r="135" fill="#c4060f" opacity=".7"/>
+    </g>
+    <rect x="106" y="106" width="300" height="300" fill="url(#glass)"/>
+    <rect x="106" y="106" width="300" height="120" fill="url(#shine)" opacity=".5"/>
+  </g>
+  <rect x="107.5" y="107.5" width="297" height="297" rx="77" fill="none" stroke="url(#edge)" stroke-width="3"/>
+  <!-- monograma M (traco grosso) com play no vale -->
+  <g filter="url(#pglow)" opacity=".8">
+    <path d="M178 330 V188 L256 276 L334 188 V330" fill="none" stroke="#ff1f2c" stroke-width="44" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path d="M178 330 V188 L256 276 L334 188 V330" fill="none" stroke="url(#play)" stroke-width="40" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M170 196 L172 300" stroke="#ffffff" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M240 306 L240 356 L281 331 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+</svg>

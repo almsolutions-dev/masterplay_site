@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071018"/><stop offset=".65" stop-color="#2b4f6e"/><stop offset="1" stop-color="#071018"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g)"/>
+  <path d="M330.0 270.0 L720.0 108.0 L720.0 432.0 Z" fill="#ffcf5a" opacity=".18"/>
+  <path d="M282.0 702.0 L306.0 297.0 L354.0 297.0 L378.0 702.0 Z" fill="#e9eef2"/>
+  <rect x="282.0" y="378" width="96.0" height="36" fill="#c0392b"/>
+  <rect x="282.0" y="477" width="96.0" height="36" fill="#c0392b"/>
+  <rect x="282.0" y="576" width="96.0" height="36" fill="#c0392b"/>
+  <rect x="300.0" y="252" width="60.0" height="45" fill="#ffcf5a"/>
+  <path d="M0 720.0 Q300.0 666.0 600 720.0 L600 900 L0 900 Z" fill="#071018"/>
+  <rect width="600" height="900" fill="url(#fade)"/>
+  <text x="300.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#fff" opacity=".75">UM FILME DEMO</text>
+  <text x="300.0" y="780" text-anchor="middle" font-family="Montserrat, Poppins, Arial Black, Arial, sans-serif" font-weight="900" font-size="86" letter-spacing="2" fill="#fff">FAROL</text>
+  <text x="300.0" y="850" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="4" fill="#fff" opacity=".7">2023</text>
+</svg>

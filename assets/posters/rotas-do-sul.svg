@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1206"/><stop offset=".65" stop-color="#a8642a"/><stop offset="1" stop-color="#1a1206"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g)"/>
+  <path d="M0 900 L0 308 L130 355 L256 453 L397 342 L550 427 L671 318 L600 900 Z" fill="#a8642a" opacity="0.45"/>
+  <path d="M0 900 L0 520 L147 498 L295 544 L412 529 L502 532 L638 465 L600 900 Z" fill="#a8642a" opacity="0.7"/>
+  <path d="M0 900 L0 626 L107 606 L265 618 L370 657 L516 650 L630 671 L600 900 Z" fill="#1a1206" opacity="0.95"/>
+  <circle cx="150.0" cy="225.0" r="60" fill="#ffd9a0" opacity=".8"/>
+  <rect width="600" height="900" fill="url(#fade)"/>
+  <text x="300.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#fff" opacity=".75">UM FILME DEMO</text>
+  <text x="300.0" y="780" text-anchor="middle" font-family="Montserrat, Poppins, Arial Black, Arial, sans-serif" font-weight="900" font-size="70" letter-spacing="2" fill="#fff">ROTAS DO SUL</text>
+  <text x="300.0" y="850" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="4" fill="#fff" opacity=".7">2022</text>
+</svg>
